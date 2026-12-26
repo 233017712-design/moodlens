@@ -12,7 +12,7 @@ from PIL import Image, ImageOps
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
 # Change this to your own Hugging Face model repository
-HF_REPO_ID = "YOUR_HF_USERNAME/moodlens-model"
+HF_REPO_ID = "rajeshofflinee/moodlens-model"
 LOCAL_DIR = Path(os.getenv("MOODLENS_MODEL_DIR", Path(__file__).parent / "MoodLens_Model"))
 EMOTIONS = ["anger", "disgust", "fear", "joy", "neutral", "sadness", "surprise"]
 IMAGE_TO_COMMON = {"angry": "anger", "disgust": "disgust", "fear": "fear", "happy": "joy",
