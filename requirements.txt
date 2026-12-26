@@ -1,0 +1,8 @@
+streamlit
+torch
+transformers
+tensorflow
+opencv-python-headless<5
+numpy
+pandas
+pillow
